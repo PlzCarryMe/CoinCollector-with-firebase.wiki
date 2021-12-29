@@ -6,25 +6,22 @@
 			
 		
 # Table of Content
-   Content version history
-1. Introduction
+   Content version history  
+1. Introduction  
 2. Technical Overview  
 2.1 Target System Requirements  
 2.2 Tools Used  
 2.3 Engines & Middleware  
 2.4 File Format  
 2.5 Technical Code  
-3. Technical Feature
+3. Technical Feature  
 3.1 Feature A  
 3.2 Feature B  
-4. Technical Design
+4. Technical Design  
 4.1 System Architecture  
 4.2 Class Diagram  
 4.3 Database Diagram  
-5. Administrative Data
-5.1 Server  
-5.2 Database  
-5.3 Other  
+5. Administrative Data  
 6. Reusable Codes
 7. Other Notes
 
