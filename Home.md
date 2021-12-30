@@ -108,7 +108,7 @@ Diagram class yang digunakan dalam game adalah sebagai berikut.
 
 4.2	Activity Diagram  
 Diagram aktivitas untuk menggambarkan alur permainan dalam Angry Bird adalah sebagai berikut.  
-
+![](https://github.com/PlzCarryMe/CoinCollector-with-firebase/blob/e5c9949ba24047bee0e37816294b107e1a9cf2c9/activity%20diagram.jpg)
 
 
 
