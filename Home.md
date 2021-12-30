@@ -104,10 +104,10 @@ Menyimpan progress game dalam Firebase sangat mudah dilakukan dan pemain pun tid
 
 ## 4.	Technical Design
 4.1	Class Diagram  
-
+Diagram class yang digunakan dalam game adalah sebagai berikut.  
 
 4.2	Activity Diagram  
-
+Diagram aktivitas untuk menggambarkan alur permainan dalam Angry Bird adalah sebagai berikut.  
 
 
 
