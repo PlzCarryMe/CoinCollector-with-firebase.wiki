@@ -1,4 +1,3 @@
-
 # Content version history:
        Time          Ver	       Author	             Changes/improvement
     14 Dec 2021      1.0	  Theofilus Ricco     	        initial release
@@ -105,6 +104,7 @@ Menyimpan progress game dalam Firebase sangat mudah dilakukan dan pemain pun tid
 ## 4.	Technical Design
 4.1	Class Diagram  
 Diagram class yang digunakan dalam game adalah sebagai berikut.  
+![](https://github.com/PlzCarryMe/CoinCollector-with-firebase/blob/e5c9949ba24047bee0e37816294b107e1a9cf2c9/class%20diagram.jpg)
 
 4.2	Activity Diagram  
 Diagram aktivitas untuk menggambarkan alur permainan dalam Angry Bird adalah sebagai berikut.  
