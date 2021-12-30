@@ -91,22 +91,22 @@ Memakai Panel dalam Canvas karena tidak mengganggu layar, fleksibel dan mudah di
 ### 3.2	Fitur B
 Menyimpan progress game
 
-3.2.1	Solution 1  
+### 3.2.1	Solution 1  
 Menyimpan dalam bentuk .json di dalam Device
 
-3.2.2	Solution 2  
+### 3.2.2	Solution 2  
 Menyimpan dalam bentuk .json di Cloud dengan Firebase
 
-3.2.3	Selected Implementation  
+### 3.2.3	Selected Implementation  
 Menyimpan progress game dalam Firebase sangat mudah dilakukan dan pemain pun tidak perlu takut kehilangan progress jika terjadi masalah dalam device pemain karena data dengan aman dan otomatis tersimpan dalam Cloud.
 
 
 ## 4.	Technical Design
-4.1	Class Diagram  
+### 4.1	Class Diagram  
 Diagram class yang digunakan dalam game adalah sebagai berikut.  
 ![](https://github.com/PlzCarryMe/CoinCollector-with-firebase/blob/e5c9949ba24047bee0e37816294b107e1a9cf2c9/class%20diagram.jpg)
 
-4.2	Activity Diagram  
+### 4.2	Activity Diagram  
 Diagram aktivitas untuk menggambarkan alur permainan dalam Angry Bird adalah sebagai berikut.  
 ![](https://github.com/PlzCarryMe/CoinCollector-with-firebase/blob/e5c9949ba24047bee0e37816294b107e1a9cf2c9/activity%20diagram.jpg)
 
